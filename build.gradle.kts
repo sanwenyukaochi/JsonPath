@@ -124,7 +124,7 @@ subprojects {
             add("implementation", "net.minidev:json-smart:2.6.1")
             add("implementation", "com.google.code.gson:gson:2.15.0")
             add("implementation", "org.json:json:20260814")
-            add("implementation", "org.codehaus.jettison:jettison:1.5.7")
+            add("implementation", "org.codehaus.jettison:jettison:1.5.8")
             add("implementation", "org.apache.tapestry:tapestry-json:5.9.2")
             add("implementation", "jakarta.json:jakarta.json-api:2.1.3")
             add("implementation", "jakarta.json.bind:jakarta.json.bind-api:3.0.4")
